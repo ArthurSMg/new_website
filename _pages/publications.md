@@ -17,7 +17,7 @@ permalink: /publications/
 
 {% bibliography --query @article %}
 
-<h2>Refereed Conference Proceedings</h2>
+<h2>Conference Proceedings</h2>
 
 {% bibliography --query @inproceedings %}
 </div>

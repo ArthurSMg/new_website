@@ -5,7 +5,7 @@ name: "Arthur Silva Magalhães"
 title: "Astrophysics PhD student"
 institution: "Nicolaus Copernicus Astronomical Center"
 email: amagalhaes@camk.edu.pl
-photo: placeholder.svg  # place your photo in images/ and update this
+photo: pfp.png  # place your photo in images/ and update this
 
 # ============================================================
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
@@ -16,6 +16,7 @@ links:
   researchgate: ""
   orcid: "https://orcid.org/my-orcid?orcid=0009-0004-8159-621X"
   twitter: ""
+  bluesky: "https://bsky.app/profile/arthurmagalhaes.bsky.social"
   linkedin: "https://www.linkedin.com/in/arthur-magalh%C3%A3es-837842147/"
   cv: "papers/academic_cv.pdf"  # e.g., "papers/cv.pdf"
 
@@ -47,24 +48,26 @@ analytics:
 # Each name is a page in _pages/. Add `label: Papers` to change the
 # navbar text without changing the URL.
 nav_pages:
-  - name: about
+    # - name: about
   - name: publications
-  - name: talks
   - name: research
-  - name: software
+    # - name: software
     # - name: team
     # - name: teaching
+  - name: talks
+  - name: outreach
   - name: hobbies
   - name: blog
 
 # ============================================================
-# STEP 5: Publications (assets/ref.bib)
+# STEP 5: Publications (assets/ref.bib) MODIFIED BY ME @ASM
 # ============================================================
 # Your name is bolded in the publication list. Write it exactly as it
 # appears in the rendered list ("Last, F. M."); list the longest form first.
+
+    
 scholar:
-  last_name: Magalhães
-  first_name: ["A. S."]
+  name_variants: ["Silva Magalhães, Arthur", "Silva Magalhães, A. S.", "Silva Magalhães, A.", "Magalhães, Arthur Silva", "Magalhães, A. S.", "Magalhães, A."]
   style: citesty
   locale: en
   source: /assets/
@@ -78,8 +81,8 @@ scholar:
   bibliography_list_attributes:
     reversed: "reversed"
   # Template-only fields, kept out of the copyable BibTeX
-  bibtex_skip_fields: [abstract, month_numeric, file, selected, code, slides, video, poster, data]
-
+  bibtex_skip_fields: [abstract, month_numeric, file, selected, code, slides, video, poster, data]    
+    
 # ============================================================
 # Advanced Settings (you probably don't need to change these)
 # ============================================================
